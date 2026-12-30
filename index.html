@@ -17,7 +17,7 @@ h2{font-size:1.3rem;line-height:1.4;letter-spacing:-.02em;margin:0 0 6px;color:v
 a:hover h2,a:focus-visible h2{text-decoration:underline;text-underline-offset:4px}
 a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 p{margin:0;color:var(--muted)}
-.video{margin-top:52px}
+.videos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:44px 28px;margin-top:52px}
 video{display:block;width:100%;max-width:360px;aspect-ratio:9/16;margin-top:20px;background:var(--ink);border-radius:12px}
 </style>
 </head>
@@ -38,13 +38,22 @@ video{display:block;width:100%;max-width:360px;aspect-ratio:9/16;margin-top:20px
       </a>
     </li>
   </ul>
-  <section class="video">
+  <div class="videos">
+  <section>
     <h2>우주 한입: 화성의 파란 노을</h2>
     <p>화성의 노을이 파랗게 보이는 이유를 다룬 32초 쇼츠</p>
     <video controls playsinline preload="metadata" poster="mars-sunset-poster.jpg" src="mars-sunset.mp4" aria-label="우주 한입 화성 편 쇼츠">
       <a href="mars-sunset.mp4">동영상 파일 열기</a>
     </video>
   </section>
+  <section>
+    <h2>우주 한입: 하루가 일 년보다 긴 금성</h2>
+    <p>금성의 자전과 공전을 비교한 30초 쇼츠</p>
+    <video controls playsinline preload="metadata" poster="venus-v3-1-poster.jpg" src="venus-v3-1.mp4" aria-label="우주 한입 금성 편 쇼츠">
+      <a href="venus-v3-1.mp4">동영상 파일 열기</a>
+    </video>
+  </section>
+  </div>
 </main>
 </body>
 </html>
